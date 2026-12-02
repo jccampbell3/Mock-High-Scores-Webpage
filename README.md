@@ -1,5 +1,5 @@
 # Final-Project
-final project web app for Adv Bus
+Integrates HTML, C#, through razor pages while creating an internal database for optimized storage and retrieval. 
 
 
 John Campbell
